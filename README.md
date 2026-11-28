@@ -34,5 +34,12 @@ Linear Regression performed better than Random Forest and Decision Tree in our c
 ## Project Team
 Team project – 3 members.
 
+
+## Dataset Download
+
+The cleaned dataset is available on Google Drive:
+
+[Download Cleaned Sales Dataset](https://drive.google.com/file/d/17e5izTXy59MYZPnhp6oN8N0GYwi_I-Jq/view?usp=sharing)
+
 ## Project Limitations
 The model has limited predictive performance. Further improvements and testing are required before real-world use.
