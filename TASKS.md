@@ -25,6 +25,9 @@ Product Demand Prediction Using Machine Learning
 | PowerPoint presentation | Muhammad Hashir and Ahmed Sayyam | Completed |
 | Final presentation review | All members | Completed |
 | Project demonstration and viva preparation | All members | Completed |
+## Task review
+-Muhammad Hashir has reviewed the final project notebook
+-The notebook and model results are checked 
 
 
 
