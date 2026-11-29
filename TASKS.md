@@ -23,7 +23,6 @@ Product Demand Prediction Using Machine Learning
 | GitHub repository setup and updates | Mohid Zahid | Completed |
 | PowerPoint presentation | Muhammad Hashir | Pending |
 | Final presentation review | Both members | Pending |
-
 | Project demonstration and viva preparation | Both members | Pending |
 
 
